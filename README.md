@@ -6,7 +6,6 @@
 
 I design and build **secure, production-grade web platforms** — from data models and concurrency invariants to polished, accessible interfaces.
 
-[![Email](https://img.shields.io/badge/Email-issamdbg@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:issamdbg@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-issamdbg-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/issamdbg)
 
 </div>
@@ -120,10 +119,6 @@ Ten production-grade TypeScript monorepos, each built around a hard engineering 
 ---
 
 <div align="center">
-
-### 📫 Let's connect
-
-**issamdbg@gmail.com**
 
 Thanks for visiting — feel free to explore the repositories!
 
