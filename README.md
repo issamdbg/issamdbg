@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm ISSAM 👋
+<img src="assets/banner.gif" alt="ISSAM — Cybersecurity × Full-Stack Developer" width="100%" />
 
 ### Cybersecurity × Full-Stack Developer
 
@@ -87,6 +87,35 @@ Ten production-grade TypeScript monorepos, each built around a hard engineering 
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![OWASP Top 10](https://img.shields.io/badge/OWASP_Top_10-2025-000000?style=for-the-badge&logo=owasp&logoColor=white)
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=issamdbg&show_icons=true&hide_border=true&bg_color=0B1220&title_color=67E8F9&icon_color=38BDF8&text_color=CBD5E1&include_all_commits=true&count_private=true" alt="issamdbg GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=issamdbg&layout=compact&langs_count=8&hide_border=true&bg_color=0B1220&title_color=67E8F9&text_color=CBD5E1" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=issamdbg&hide_border=true&background=0B1220&ring=38BDF8&fire=67E8F9&currStreakLabel=67E8F9&sideLabels=CBD5E1&dates=64748B&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=issamdbg&theme=github_dark" alt="Profile summary" width="100%" />
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/issamdbg/issamdbg/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/issamdbg/issamdbg/output/github-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/issamdbg/issamdbg/output/github-snake-dark.svg" />
+</picture>
+
+</div>
 
 ---
 
