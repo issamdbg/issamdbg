@@ -18,12 +18,26 @@ I design and build **secure, production-grade web platforms** — from data mode
 
 > A self-hosted, defensive-security platform ("mini SIEM") where security teams register assets, ingest vulnerability scan results and application logs, and triage findings through an RBAC-protected dashboard with a tamper-evident audit trail.
 
-- **Vulnerability management** — CVSS 4.0 scoring, OWASP Top 10:2025 mapping, deduplication, SLA tracking
-- **Log anomaly detection** — brute-force, impossible-travel, privilege-escalation and rate-anomaly rules
-- **Security engineering** — OAuth2 + JWT rotation, TOTP MFA, RBAC, hash-chained audit log, STRIDE threat model
-- **Stack:** `FastAPI` · `Next.js 16` · `React 19` · `PostgreSQL 18` · `Redis 8` · `Docker` · `GitHub Actions`
+- **Vulnerability management** — Trivy/ZAP/generic JSON importers, CVSS score-based severity, OWASP Top 10:2025 mapping, fingerprint deduplication, SLA tracking, guarded triage state machine
+- **Log analytics** — per-asset API-key ingestion, explainable rules R1–R4 (brute force, impossible travel, off-hours privilege change, rate anomaly), 30-minute alert dedup, live WebSocket feed
+- **Security engineering** — Argon2id, JWT access + rotating refresh tokens with reuse detection, TOTP MFA + backup codes, RBAC (admin/analyst/viewer), hash-chained audit log with verify endpoint, STRIDE threat model
+- **DevSecOps** — CI on PostgreSQL 18 + Redis 8 (migrations, seed, smoke test, coverage gate), Semgrep, pip-audit, npm audit, Trivy, Gitleaks, Dependabot, hardened non-root containers
+- **Stack:** `FastAPI` · `Python 3.12` · `Next.js 16` · `React 19` · `TypeScript` · `PostgreSQL 18` · `Redis 8` · `Docker` · `GitHub Actions`
 
-> 🚧 **In development** — architecture, security roadmap and threat model are documented in the repository.
+> ✅ **Implemented & published** — backend, frontend, Alembic migrations, 53 backend tests, Vitest suite, Docker Compose stack, CI security gates and a detailed threat model are in the repository. Run locally with `docker compose up --build` (no hosted demo instance).
+
+---
+
+## 🧪 Security Labs & Tools
+
+| Repository | What it is | Stack |
+| :--- | :--- | :--- |
+| **[php-lab-rfi](https://github.com/issamdbg/php-lab-rfi)** | Deliberately vulnerable RFI lab: vuln vs. fixed diff, dynamic flags + validation, hints, write-up, exploit automation, E2E test, localhost-only | PHP (from scratch, no Composer) · Docker |
+| **[php-lab-lfi](https://github.com/issamdbg/php-lab-lfi)** | Local File Inclusion lab with the same guided lab structure | PHP · Docker |
+| **[php-lab-session-hijack](https://github.com/issamdbg/php-lab-session-hijack)** | Session hijacking via predictable session identifiers, with exploit automation and remediation diff | PHP · Docker |
+| **[php-lab-sql-injection](https://github.com/issamdbg/php-lab-sql-injection)** | SQL injection in a realistic inventory portal; parameterised-query fix and E2E check | PHP · SQLite · Docker |
+| **[php-lab-jwt](https://github.com/issamdbg/php-lab-jwt)** | JWT `alg:none` bypass lab with a JWT implementation written in pure PHP (no libraries) | PHP · Docker |
+| **[qt-process-manager](https://github.com/issamdbg/qt-process-manager)** | **ProcPilot** — native Qt 6 / C++17 desktop process manager: search, inspect, control and export processes | Qt 6 Widgets · C++17 · CMake · Ninja |
 
 ---
 
@@ -61,6 +75,8 @@ Ten production-grade TypeScript monorepos, each built around a hard engineering 
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **Backend & Data**
